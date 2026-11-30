@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-06-03",
-    "sg_ron98_cheapest": 3.93,
-    "jb_ron97_myr": 4.65,
-    "jb_ron97_sgd": 1.499,
-    "fx": 0.32242,
-    "gap_sgd": 2.431
-  },
-  {
     "date": "2026-06-04",
     "sg_ron98_cheapest": 3.93,
     "jb_ron97_myr": 4.35,
@@ -1433,6 +1425,14 @@
   },
   {
     "date": "2026-11-29",
+    "sg_ron98_cheapest": 4.07,
+    "jb_ron97_myr": 3.75,
+    "jb_ron97_sgd": 1.173,
+    "fx": 0.31286,
+    "gap_sgd": 2.897
+  },
+  {
+    "date": "2026-11-30",
     "sg_ron98_cheapest": 4.07,
     "jb_ron97_myr": 3.75,
     "jb_ron97_sgd": 1.173,

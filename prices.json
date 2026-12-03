@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T20:07:15.855793+00:00",
+  "generated_at": "2026-12-03T23:47:46.767263+00:00",
   "fx": {
-    "rate": 0.31099,
-    "date": "2026-12-02",
+    "rate": 0.31036,
+    "date": "2026-12-03",
     "source": "frankfurter.app"
   },
   "malaysia": {
@@ -14,28 +14,28 @@
     "note": "Unsubsidised rates. RON95 subsidised rate (RM1.99) not applicable to SG-registered vehicles."
   },
   "singapore": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "prices": {
-      "diesel": [
-        {
-          "brand": "Sinopec",
-          "price": 3.98
-        },
-        {
-          "brand": "SPC",
-          "price": 4.0
-        },
+      "ron95": [
         {
           "brand": "Esso",
-          "price": 4.04
+          "price": 3.56
         },
         {
           "brand": "Shell",
-          "price": 4.04
+          "price": 3.56
+        },
+        {
+          "brand": "SPC",
+          "price": 3.56
         },
         {
           "brand": "Caltex",
-          "price": 4.04
+          "price": 3.56
+        },
+        {
+          "brand": "Sinopec",
+          "price": 3.56
         }
       ],
       "ron92": [
@@ -70,28 +70,6 @@
           "price": 4.08
         }
       ],
-      "ron95": [
-        {
-          "brand": "Esso",
-          "price": 3.56
-        },
-        {
-          "brand": "Shell",
-          "price": 3.56
-        },
-        {
-          "brand": "SPC",
-          "price": 3.56
-        },
-        {
-          "brand": "Caltex",
-          "price": 3.56
-        },
-        {
-          "brand": "Sinopec",
-          "price": 3.56
-        }
-      ],
       "premium": [
         {
           "brand": "Sinopec",
@@ -104,6 +82,28 @@
         {
           "brand": "Shell",
           "price": 4.3
+        }
+      ],
+      "diesel": [
+        {
+          "brand": "Sinopec",
+          "price": 3.98
+        },
+        {
+          "brand": "SPC",
+          "price": 4.0
+        },
+        {
+          "brand": "Esso",
+          "price": 4.04
+        },
+        {
+          "brand": "Shell",
+          "price": 4.04
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.04
         }
       ]
     },

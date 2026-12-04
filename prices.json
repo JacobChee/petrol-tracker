@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:40:53.472815+00:00",
+  "generated_at": "2026-12-04T12:58:18.410344+00:00",
   "fx": {
     "rate": 0.31036,
     "date": "2026-12-03",
@@ -16,28 +16,6 @@
   "singapore": {
     "date": "2026-12-04",
     "prices": {
-      "diesel": [
-        {
-          "brand": "Sinopec",
-          "price": 3.98
-        },
-        {
-          "brand": "SPC",
-          "price": 4.0
-        },
-        {
-          "brand": "Esso",
-          "price": 4.04
-        },
-        {
-          "brand": "Shell",
-          "price": 4.04
-        },
-        {
-          "brand": "Caltex",
-          "price": 4.04
-        }
-      ],
       "ron98": [
         {
           "brand": "Sinopec",
@@ -54,6 +32,20 @@
         {
           "brand": "SPC",
           "price": 4.08
+        }
+      ],
+      "premium": [
+        {
+          "brand": "Sinopec",
+          "price": 4.2
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.26
+        },
+        {
+          "brand": "Shell",
+          "price": 4.3
         }
       ],
       "ron92": [
@@ -92,18 +84,26 @@
           "price": 3.56
         }
       ],
-      "premium": [
+      "diesel": [
         {
           "brand": "Sinopec",
-          "price": 4.2
+          "price": 3.98
         },
         {
-          "brand": "Caltex",
-          "price": 4.26
+          "brand": "SPC",
+          "price": 4.0
+        },
+        {
+          "brand": "Esso",
+          "price": 4.04
         },
         {
           "brand": "Shell",
-          "price": 4.3
+          "price": 4.04
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.04
         }
       ]
     },

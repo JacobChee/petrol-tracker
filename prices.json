@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:47:46.767263+00:00",
+  "generated_at": "2026-12-04T01:40:53.472815+00:00",
   "fx": {
     "rate": 0.31036,
     "date": "2026-12-03",
@@ -14,8 +14,62 @@
     "note": "Unsubsidised rates. RON95 subsidised rate (RM1.99) not applicable to SG-registered vehicles."
   },
   "singapore": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "prices": {
+      "diesel": [
+        {
+          "brand": "Sinopec",
+          "price": 3.98
+        },
+        {
+          "brand": "SPC",
+          "price": 4.0
+        },
+        {
+          "brand": "Esso",
+          "price": 4.04
+        },
+        {
+          "brand": "Shell",
+          "price": 4.04
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.04
+        }
+      ],
+      "ron98": [
+        {
+          "brand": "Sinopec",
+          "price": 4.07
+        },
+        {
+          "brand": "Esso",
+          "price": 4.08
+        },
+        {
+          "brand": "Shell",
+          "price": 4.08
+        },
+        {
+          "brand": "SPC",
+          "price": 4.08
+        }
+      ],
+      "ron92": [
+        {
+          "brand": "Esso",
+          "price": 3.53
+        },
+        {
+          "brand": "Caltex",
+          "price": 3.53
+        },
+        {
+          "brand": "SPC",
+          "price": 3.54
+        }
+      ],
       "ron95": [
         {
           "brand": "Esso",
@@ -38,38 +92,6 @@
           "price": 3.56
         }
       ],
-      "ron92": [
-        {
-          "brand": "Esso",
-          "price": 3.53
-        },
-        {
-          "brand": "Caltex",
-          "price": 3.53
-        },
-        {
-          "brand": "SPC",
-          "price": 3.54
-        }
-      ],
-      "ron98": [
-        {
-          "brand": "Sinopec",
-          "price": 4.07
-        },
-        {
-          "brand": "Esso",
-          "price": 4.08
-        },
-        {
-          "brand": "Shell",
-          "price": 4.08
-        },
-        {
-          "brand": "SPC",
-          "price": 4.08
-        }
-      ],
       "premium": [
         {
           "brand": "Sinopec",
@@ -82,28 +104,6 @@
         {
           "brand": "Shell",
           "price": 4.3
-        }
-      ],
-      "diesel": [
-        {
-          "brand": "Sinopec",
-          "price": 3.98
-        },
-        {
-          "brand": "SPC",
-          "price": 4.0
-        },
-        {
-          "brand": "Esso",
-          "price": 4.04
-        },
-        {
-          "brand": "Shell",
-          "price": 4.04
-        },
-        {
-          "brand": "Caltex",
-          "price": 4.04
         }
       ]
     },

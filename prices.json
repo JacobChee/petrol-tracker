@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:01:03.351204+00:00",
+  "generated_at": "2026-12-10T14:59:10.358828+00:00",
   "fx": {
     "rate": 0.31273,
     "date": "2026-12-09",
@@ -16,18 +16,40 @@
   "singapore": {
     "date": "2026-12-10",
     "prices": {
-      "ron92": [
+      "premium": [
         {
-          "brand": "Esso",
-          "price": 3.53
+          "brand": "Sinopec",
+          "price": 4.2
         },
         {
           "brand": "Caltex",
-          "price": 3.53
+          "price": 4.26
+        },
+        {
+          "brand": "Shell",
+          "price": 4.3
+        }
+      ],
+      "diesel": [
+        {
+          "brand": "Sinopec",
+          "price": 3.98
         },
         {
           "brand": "SPC",
-          "price": 3.54
+          "price": 4.0
+        },
+        {
+          "brand": "Esso",
+          "price": 4.04
+        },
+        {
+          "brand": "Shell",
+          "price": 4.04
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.04
         }
       ],
       "ron95": [
@@ -52,20 +74,6 @@
           "price": 3.56
         }
       ],
-      "premium": [
-        {
-          "brand": "Sinopec",
-          "price": 4.2
-        },
-        {
-          "brand": "Caltex",
-          "price": 4.26
-        },
-        {
-          "brand": "Shell",
-          "price": 4.3
-        }
-      ],
       "ron98": [
         {
           "brand": "Sinopec",
@@ -84,26 +92,18 @@
           "price": 4.08
         }
       ],
-      "diesel": [
-        {
-          "brand": "Sinopec",
-          "price": 3.98
-        },
-        {
-          "brand": "SPC",
-          "price": 4.0
-        },
+      "ron92": [
         {
           "brand": "Esso",
-          "price": 4.04
-        },
-        {
-          "brand": "Shell",
-          "price": 4.04
+          "price": 3.53
         },
         {
           "brand": "Caltex",
-          "price": 4.04
+          "price": 3.53
+        },
+        {
+          "brand": "SPC",
+          "price": 3.54
         }
       ]
     },

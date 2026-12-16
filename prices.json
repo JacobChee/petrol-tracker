@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:20:50.459952+00:00",
+  "generated_at": "2026-12-16T11:00:04.270793+00:00",
   "fx": {
     "rate": 0.31123,
     "date": "2026-12-15",
@@ -14,22 +14,8 @@
     "note": "Unsubsidised rates. RON95 subsidised rate (RM1.99) not applicable to SG-registered vehicles."
   },
   "singapore": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "prices": {
-      "premium": [
-        {
-          "brand": "Sinopec",
-          "price": 4.2
-        },
-        {
-          "brand": "Caltex",
-          "price": 4.26
-        },
-        {
-          "brand": "Shell",
-          "price": 4.3
-        }
-      ],
       "ron92": [
         {
           "brand": "Esso",
@@ -42,6 +28,20 @@
         {
           "brand": "SPC",
           "price": 3.54
+        }
+      ],
+      "premium": [
+        {
+          "brand": "Sinopec",
+          "price": 4.2
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.26
+        },
+        {
+          "brand": "Shell",
+          "price": 4.3
         }
       ],
       "ron98": [
@@ -60,28 +60,6 @@
         {
           "brand": "SPC",
           "price": 4.08
-        }
-      ],
-      "ron95": [
-        {
-          "brand": "Esso",
-          "price": 3.56
-        },
-        {
-          "brand": "Shell",
-          "price": 3.56
-        },
-        {
-          "brand": "SPC",
-          "price": 3.56
-        },
-        {
-          "brand": "Caltex",
-          "price": 3.56
-        },
-        {
-          "brand": "Sinopec",
-          "price": 3.56
         }
       ],
       "diesel": [
@@ -104,6 +82,28 @@
         {
           "brand": "Caltex",
           "price": 4.04
+        }
+      ],
+      "ron95": [
+        {
+          "brand": "Esso",
+          "price": 3.56
+        },
+        {
+          "brand": "Shell",
+          "price": 3.56
+        },
+        {
+          "brand": "SPC",
+          "price": 3.56
+        },
+        {
+          "brand": "Caltex",
+          "price": 3.56
+        },
+        {
+          "brand": "Sinopec",
+          "price": 3.56
         }
       ]
     },

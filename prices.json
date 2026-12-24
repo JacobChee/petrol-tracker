@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:54:23.426634+00:00",
+  "generated_at": "2026-12-24T06:59:20.518707+00:00",
   "fx": {
     "rate": 0.31204,
     "date": "2026-12-23",
@@ -16,20 +16,6 @@
   "singapore": {
     "date": "2026-12-24",
     "prices": {
-      "ron92": [
-        {
-          "brand": "Esso",
-          "price": 3.53
-        },
-        {
-          "brand": "Caltex",
-          "price": 3.53
-        },
-        {
-          "brand": "SPC",
-          "price": 3.54
-        }
-      ],
       "ron95": [
         {
           "brand": "Esso",
@@ -64,6 +50,20 @@
         {
           "brand": "Shell",
           "price": 4.3
+        }
+      ],
+      "ron92": [
+        {
+          "brand": "Esso",
+          "price": 3.53
+        },
+        {
+          "brand": "Caltex",
+          "price": 3.53
+        },
+        {
+          "brand": "SPC",
+          "price": 3.54
         }
       ],
       "ron98": [

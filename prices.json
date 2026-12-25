@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T06:59:20.518707+00:00",
+  "generated_at": "2026-12-25T04:40:44.298942+00:00",
   "fx": {
-    "rate": 0.31204,
-    "date": "2026-12-23",
+    "rate": 0.31236,
+    "date": "2026-12-24",
     "source": "frankfurter.app"
   },
   "malaysia": {
@@ -14,7 +14,7 @@
     "note": "Unsubsidised rates. RON95 subsidised rate (RM1.99) not applicable to SG-registered vehicles."
   },
   "singapore": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "prices": {
       "ron95": [
         {
@@ -38,34 +38,6 @@
           "price": 3.56
         }
       ],
-      "premium": [
-        {
-          "brand": "Sinopec",
-          "price": 4.2
-        },
-        {
-          "brand": "Caltex",
-          "price": 4.26
-        },
-        {
-          "brand": "Shell",
-          "price": 4.3
-        }
-      ],
-      "ron92": [
-        {
-          "brand": "Esso",
-          "price": 3.53
-        },
-        {
-          "brand": "Caltex",
-          "price": 3.53
-        },
-        {
-          "brand": "SPC",
-          "price": 3.54
-        }
-      ],
       "ron98": [
         {
           "brand": "Sinopec",
@@ -82,6 +54,20 @@
         {
           "brand": "SPC",
           "price": 4.08
+        }
+      ],
+      "ron92": [
+        {
+          "brand": "Esso",
+          "price": 3.53
+        },
+        {
+          "brand": "Caltex",
+          "price": 3.53
+        },
+        {
+          "brand": "SPC",
+          "price": 3.54
         }
       ],
       "diesel": [
@@ -104,6 +90,20 @@
         {
           "brand": "Caltex",
           "price": 4.04
+        }
+      ],
+      "premium": [
+        {
+          "brand": "Sinopec",
+          "price": 4.2
+        },
+        {
+          "brand": "Caltex",
+          "price": 4.26
+        },
+        {
+          "brand": "Shell",
+          "price": 4.3
         }
       ]
     },

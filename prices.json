@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:40:44.298942+00:00",
+  "generated_at": "2026-12-26T04:38:03.434954+00:00",
   "fx": {
     "rate": 0.31236,
     "date": "2026-12-24",
@@ -14,7 +14,7 @@
     "note": "Unsubsidised rates. RON95 subsidised rate (RM1.99) not applicable to SG-registered vehicles."
   },
   "singapore": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "prices": {
       "ron95": [
         {
